@@ -1,0 +1,5 @@
+{
+  "name": "SubSplitter Pro",
+  "description": "A professional tool to split subtitle files (SRT) by time intervals while maintaining synchronization. Features automatic timestamp adjustment and job history.",
+  "requestFramePermissions": []
+}
